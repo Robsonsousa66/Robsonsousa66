@@ -1,6 +1,6 @@
 # Olá, eu sou o Robson 👋
 
-🇺🇸 [English](README.md) · 🇧🇷 **Português**
+🇺🇸 [English](https://github.com/Robsonsousa66) · 🇧🇷 **Português**
 
 **Desenvolvedor Back-end Pleno** · Node.js · NestJS · TypeScript · MySQL · PHP
 
